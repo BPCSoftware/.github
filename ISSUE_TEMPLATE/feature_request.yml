@@ -1,0 +1,60 @@
+name: Feature request
+description: Suggest a new feature, an improvement, or a documentation change.
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for your suggestion. Please search existing issues before you continue.
+
+        This issue will be public. Do not include confidential information.
+  - type: dropdown
+    id: request-type
+    attributes:
+      label: Request type
+      options:
+        - New feature
+        - Improvement to existing functionality
+        - Documentation
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or motivation
+      description: Describe the problem you want to solve and who it affects.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed solution
+      description: Describe what you would like to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe any alternative solutions or workarounds you have considered.
+    validations:
+      required: false
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Add examples, mockups, or links that help explain the request.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I have searched existing issues, and this has not already been requested.
+          required: true
+        - label: This request does not contain confidential information.
+          required: true
+        - label: I agree to follow the [Code of Conduct](https://github.com/BPCSoftware/.github/blob/main/CODE_OF_CONDUCT.md).
+          required: true

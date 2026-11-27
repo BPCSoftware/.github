@@ -1,0 +1,78 @@
+name: Bug report
+description: Report something that is not working as expected.
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a problem. Please search existing issues before you continue.
+
+        **Do not use this form to report security vulnerabilities.** Follow the [security policy](https://github.com/BPCSoftware/.github/blob/main/SECURITY.md) instead.
+
+        This issue will be public. Remove credentials, access tokens, tenant or subscription identifiers, personal data, and other confidential information from everything you share.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Describe the problem, including any error messages.
+    validations:
+      required: true
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the minimal steps needed to reproduce the problem.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected behavior
+      description: Describe what you expected to happen.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The release, version, or commit where you found the problem.
+      placeholder: For example, 1.2.0 or a commit SHA
+    validations:
+      required: false
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include any details that may be relevant to the problem.
+      placeholder: |
+        - Operating system:
+        - Browser:
+        - Runtime or tool versions (for example, Node.js, .NET, or PowerShell):
+        - Microsoft 365 or Azure service involved:
+    validations:
+      required: false
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Add logs, screenshots, or anything else that helps explain the problem. Check attachments for sensitive information before you share them.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I have searched existing issues, and this problem has not already been reported.
+          required: true
+        - label: This report does not contain details of a security vulnerability.
+          required: true
+        - label: I have removed credentials, personal data, and other confidential information from this report.
+          required: true
+        - label: I agree to follow the [Code of Conduct](https://github.com/BPCSoftware/.github/blob/main/CODE_OF_CONDUCT.md).
+          required: true
